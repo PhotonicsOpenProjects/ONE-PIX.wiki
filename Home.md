@@ -23,4 +23,6 @@ This package is intended to provide:
 - Acquisitions and reconstructions scripts implementing various compressed imaging methods 
 - Analysis tools to make use of the measured datacubes 
 
-``<img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/blob/main/imgs/ONEPIX_kit.JPG" width="500" >
+<p align="center">
+<img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/blob/main/imgs/ONEPIX_kit.JPG" width="500" >
+</p>
