@@ -24,5 +24,6 @@ After the end of a measurement, the datacube is reconstructed and an RGB reconst
 <p align="center">
 <img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/blob/main/ONE-PIX_soft/imgs/ONEPIX_app_acquisition_tab_rgb.png" width="650" >
 </p>
+
 A slider allows to switch this display between the spatial frequency domain and the RGB image of the measured datacube.
 
