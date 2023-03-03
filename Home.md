@@ -6,7 +6,7 @@ Introduction
 ------------
 
 The ONE-PIX kit is a low-cost single-pixel hyperspectral imaging education kit. This module is fully available on GitHub.
-The current implementation has been developed in Python 3 and tested on a Raspberry Pi 4 8 Go, running Raspbian 11 (bullseye), but should also work with Windows or Ubuntu on most computers. The ONE-PIX API is documenter [here](https://one-pix.readthedocs.io/en/latest/api.html#)
+The current implementation has been developed in Python 3 and tested on a Raspberry Pi 4 8 Go, running Raspbian 11 (bullseye), but should also work with Windows or Ubuntu on most computers. The ONE-PIX API is documented [here](https://one-pix.readthedocs.io/en/latest/api.html#).
 
  
 Motivations
