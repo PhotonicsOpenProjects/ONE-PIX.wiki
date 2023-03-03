@@ -1,6 +1,4 @@
-.. figure:: _static/logos.png
-    :figwidth: 75%
-    :align: center
+![ONE-PIX logo](https://github.com/PhotonicsOpenProjects/ONE-PIX/blob/main/imgs/logos.png)
 	
 	
 
@@ -25,7 +23,4 @@ This package is intended to provide:
 - Acquisitions and reconstructions scripts implementing various compressed imaging methods 
 - Analysis tools to make use of the measured datacubes 
 
-
-.. figure:: _static/ONEPIX_kit.JPG
-    :figwidth: 50%
-    :align: center
+![ONE-PIX kit](https://github.com/PhotonicsOpenProjects/ONE-PIX/blob/main/imgs/ONEPIX_kit.JPG)
