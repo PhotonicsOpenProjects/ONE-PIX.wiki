@@ -1,6 +1,3 @@
-Datacubes analysis
---------------------
-
 Once datacubes have been measured, they are saved in ENVI format. These data are raw and need to be analysed to uncover information of significance. 
 The easiest way to quickly analyse your data is to use the second tab of the application "ONEPIX_app.py" of which the interface is shown below:
 
