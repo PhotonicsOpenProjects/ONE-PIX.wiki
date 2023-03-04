@@ -9,7 +9,7 @@ ONE-PIX_app Acquisition tab
 After running the ONEPIX_app.py script, the application is displayed directly on the acquisition tab of the datacubes as shown below:
 
 <p align="center">
-<img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/blob/main/ONE-PIX_soft/imgs/ONEPIX_app_acquisition_tab.png" width="650" >
+<img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/blob/main/ONE-PIX_soft/imgs/ONEPIX_app_acquisition_tab.png" width="600" >
 </p>
 
 The first action to perform is to select and connect your spectrometer and an imaging method (FourierSplit/FourierShift/Hadamard,...).
@@ -22,7 +22,7 @@ Once the Acquire Hypercube button is pressed, an estimated measurement time is d
 After the end of a measurement, the datacube is reconstructed and an RGB reconstruction is displayed in the main display of the tab as shown below.
 
 <p align="center">
-<img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/blob/main/ONE-PIX_soft/imgs/ONEPIX_app_acquisition_tab_rgb.png" width="650" >
+<img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/blob/main/ONE-PIX_soft/imgs/ONEPIX_app_acquisition_tab_rgb.png" width="600" >
 </p>
 
 A slider allows to switch this display between the spatial frequency domain and the RGB image of the measured datacube.
