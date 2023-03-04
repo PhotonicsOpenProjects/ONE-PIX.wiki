@@ -27,3 +27,5 @@ After the end of a measurement, the datacube is reconstructed and an RGB reconst
 
 A slider allows to switch this display between the spatial frequency domain and the RGB image of the measured datacube.
 
+
+An other option for more advanced uses is to execute the script "ONEPIX_acquisition.py" after setting all the parameters in the json file "acquisition_param_ONEPIX". Then a second script "ONEPIX_reconstruction.py" allows to load datacubes and enables you to play with the data as you wish.
