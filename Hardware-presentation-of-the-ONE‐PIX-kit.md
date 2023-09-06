@@ -1,5 +1,3 @@
-# Hardware presentation of the ONE-PIX kit 
-
 ## component list 
 
 
