@@ -39,7 +39,7 @@ There is seven pieces to 3d printed. 3 of them are aeration to fix on the ONE-PI
 are components fixation parts.STL files for the 3d printing can be found [here]()
 
 <p align="center">
-<img src="img/3d_print.png" alt="3d printed parts" width="300"/>
+<img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/blob/main/imgs/hardware_production/3d_print.png" alt="3d printed parts" width="300"/>
 </p>
 
 
@@ -57,14 +57,14 @@ one face in relation to the other with a tangle of slots then tap with a mallet
 
 
 <p align="center">
-<img src="img/gif_mdf_assembly.gif" alt="mdf part assembly" width="300"/>
+<img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/blob/main/imgs/hardware_production/gif_mdf_assembly.gif" alt="mdf part assembly" width="300"/>
 </p>
 
 In a second step after the assembly of the MDF parts, 
 it is necessary to fix the ventilation parts printed in 3d on the box using M3 screw and  nuts
 
 <p align="center">
-<img src="img/gif_3dprint_assembly.gif" alt="mdf part assembly" width="300"/>
+<img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/blob/main/imgs/hardware_production/gif_3dprint_assembly.gif" alt="mdf part assembly" width="300"/>
 </p>
 
 After fixing the air vents, it is necessary to mount and fix the components in the one pix box
@@ -76,13 +76,13 @@ After fixing the air vents, it is necessary to mount and fix the components in t
 Secure the optical tube support to the front using M6 screws and nuts
 
 <p align="center">
-<img src="img/gif_component_assembly.gif" alt="components assembly" width="300"/>
+<img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/blob/main/imgs/hardware_production/gif_component_assembly.gif" alt="components assembly" width="300"/>
 </p>
 
 ## ONE-PIX wiring 
 
 <p align="center">
-<img src="img/wiring_schematics.png" alt="wiring_schematics" width="500"/>
+<img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/blob/main/imgs/hardware_production/wiring_schematics.PNG" alt="wiring_schematics" width="500"/>
 </p>
 
 - Connect the wire raspberry pi camera on the raspberry pi board
