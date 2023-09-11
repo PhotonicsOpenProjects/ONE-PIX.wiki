@@ -3,13 +3,13 @@
 A digital image is a matrix in which each element called a pixel contains spatial information on the light intensity reflected by the photographed scene. This light intensity can also be resolved spectrally. The spectral resolution of an image can range from a single spectral information (panchromatic image) to more than 1000 spectral channels (hyperspectral image).
 
 <p align="center">
-<img src="img/hyperspectral_theory/hyperspectral_image.png" alt="hyperspectral image" width="1000"/>
+<img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/blob/main/imgs/hyperspectral_theory/hyperspectral_image.png" alt="hyperspectral image" width="1000"/>
 </p>
 
 Thus a hyperspectral image is represented from a mathematical point of view by a three-dimensional matrix called datacube or hypercube. Two dimensions are spatial and the third is spectral. Thus each pixel of a hyperspectral image contains a spectrum of the photographed scene:
 
 <p align="center">
-<img src="img/hyperspectral_theory/gif_spectrum_pix.gif" alt="hyperspectral image" width="500"/>
+<img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/blob/main/imgs/hyperspectral_theory/gif_spectrum_pix.gif" alt="hyperspectral image" width="500"/>
 </p>
 
 
@@ -19,7 +19,7 @@ Hyperspectral imaging thus makes it possible to obtain spatial and spectral info
 
 
 <p align="center">
-<img src="img/hyperspectral_theory/application.png" alt="hyperspectral image" width="1000"/>
+<img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/blob/main/imgs/hyperspectral_theory/application.png" alt="hyperspectral image" width="1000"/>
 </p>
 
 # Single Pixel Imaging theory
@@ -36,7 +36,7 @@ $$m_{k}=\\Delta t \\cdot (\\phi_{0} \\cdot p_{k}^{t}\\cdot S+D)$$
 Three examples of patterns from distinct bases are represented below:
 
 <p align="center">
-<img src="img/singlepixel_theory/patterns_examples.png" alt="patterns examples" width="300"/>
+<img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/blob/main/imgs/singlepixel_theory/patterns_examples.png" alt="patterns examples" width="300"/>
 </p>
 
 
@@ -50,7 +50,7 @@ In a coordinate system (𝑥, 𝑦) a scene 𝑆 is analysable in the spatial fr
  This duality in 2D space is represented below:
 
 <p align="center">
-<img src="img/singlepixel_theory/output.png" alt="patterns examples" width="500"/>
+<img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/blob/main/imgs/singlepixel_theory/output.png" alt="patterns examples" width="500"/>
 </p>
 
 Numerically, this relationship can be decomposed into two double sums such that:
@@ -63,6 +63,6 @@ This double projection is compensated by the conjugate symmetry property of the 
 
 
 <p align="center">
-<img src="img/singlepixel_theory/FourierSPI.gif" alt="patterns examples" width="700"/>
+<img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/blob/main/imgs/singlepixel_theory/FourierSPI.gif" alt="patterns examples" width="700"/>
 </p>
 
