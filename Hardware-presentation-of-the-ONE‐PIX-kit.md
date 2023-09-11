@@ -16,7 +16,7 @@ RGB camera| Module camera V3 with CSI cable >300mm|
 The ONE-PIX box is made of 6 sides and work under the principle of nested boxes.
 
 <p align="center">
-<img src="img/mdf.png" alt="MDF parts" width="300"/>
+<img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/blob/main/imgs/hardware_production/mdf.png" alt="MDF parts" width="300"/>
 </p>
 
 The machining of the sides is made by laser cutting of 3mm ticks MDF board. The easiest way to have
