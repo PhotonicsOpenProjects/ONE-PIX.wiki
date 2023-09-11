@@ -44,7 +44,9 @@ Three examples of patterns from distinct bases are represented below:
 
 In a coordinate system (𝑥, 𝑦) a scene 𝑆 is analysable in the spatial frequency domain (𝑢, 𝑣)  using its two-dimensional Fourier transform $\\hat{S}$ such that:
 
-$`\\hat{S}(u,v)=\\int_{x=-\\infty}^{+\\infty}\\int_{y=-\\infty}^{+\\infty} S(x,y)\\cdot e^{-2i\\pi \\cdot(xu+yv)}dxdy`$
+$\\hat{S}(u,v)=\\int_{x=-\\infty}^{+\\infty}\\int_{y=-\\infty}^{+\\infty} S(x,y)\\cdot e^{-2i\\pi \\cdot(xu+yv)}dxdy$
+
+
 
  This duality in 2D space is represented below:
 
@@ -54,7 +56,7 @@ $`\\hat{S}(u,v)=\\int_{x=-\\infty}^{+\\infty}\\int_{y=-\\infty}^{+\\infty} S(x,y
 
 Numerically, this relationship can be decomposed into two double sums such that:
 
-    $\\hat{S}(u,v)=\\sum_{x=0}^{M}\\sum_{y=0}^{N} S(x,y)\\cdot cos\\Big(2\\pi \\cdot\\big(\\frac{xu}{M}+\\frac{yv}{N}\\big)\\Big) -i\\cdot \\sum_{x=0}^{M}\\sum_{y=0}^{N} S(x,y)\\cdot sin\\Big(2\\pi \\cdot\\big(\\frac{xu}{M}+\\frac{yv}{N}\\big)\\Big)$
+   
 
 This relationship is reflected in the fact that a Fourier spectrum is reconstructable after projections of a series of real patterns (represented by the cosine) and a series of imaginary patterns (represented by the sine)
 
