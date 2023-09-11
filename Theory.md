@@ -44,7 +44,7 @@ Three examples of patterns from distinct bases are represented below:
 
 In a coordinate system (𝑥, 𝑦) a scene 𝑆 is analysable in the spatial frequency domain (𝑢, 𝑣)  using its two-dimensional Fourier transform $\\hat{S}$ such that:
 
-$ \\hat{S}(u,v)=\\int_{x=-\\infty}^{+\\infty}\\int_{y=-\\infty}^{+\\infty} S(x,y)\\cdot e^{-2i\\pi \\cdot(xu+yv)}dxdy $
+$\\hat{S}(u,v)=\\int_{x=-\\infty}^{+\\infty}\\int_{y=-\\infty}^{+\\infty} S(x,y)\\cdot e^{-2i\\pi \\cdot(xu+yv)}dxdy$
 
  This duality in 2D space is represented below:
 
