@@ -56,7 +56,7 @@ $\\hat{S}(u,v)=\\int_{x=-\\infty}^{+\\infty}\\int_{y=-\\infty}^{+\\infty} S(x,y)
 
 Numerically, this relationship can be decomposed into two double sums such that:
 
-$\hat{S}(u,v)=\\sum_{x=0}^{M}\\sum_{y=0}^{N} S(x,y)\\cdot cos\\Big(2\\pi \\cdot\\big(\\frac{xu}{M}+\\frac{yv}{N}\\big)\\Big) -i\\cdot \\sum_{x=0}^{M}\\sum_{y=0}^{N} S(x,y)\\cdot sin\\Big(2\\pi \\cdot\\big(\\frac{xu}{M}+\\frac{yv}{N}\\big)\\Big)$
+$\\hat{S}(u,v)=\\sum_{x=0}^{M}\\sum_{y=0}^{N} S(x,y)\\cdot cos\\Big(2\\pi \\cdot\\big(\\frac{xu}{M}+\\frac{yv}{N}\\big)\\Big) -i\\cdot \\sum_{x=0}^{M}\\sum_{y=0}^{N} S(x,y)\\cdot sin\\Big(2\\pi \\cdot\\big(\\frac{xu}{M}+\\frac{yv}{N}\\big)\\Big)$
 
    
 
