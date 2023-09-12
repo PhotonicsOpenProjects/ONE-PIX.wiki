@@ -18,7 +18,7 @@ This interface has been designed to easily integrate community developments.
 in fact it is possible to implement new spectrometer models (more information [here]()) or new horthogonal pattern bases (more information [here]())
 
 
-##HAS Method 
+## HAS Method 
 
 <p align="center">
 <img src="measure_principle/HAS_principle.png" alt="FIS_principle" width="600"/>
