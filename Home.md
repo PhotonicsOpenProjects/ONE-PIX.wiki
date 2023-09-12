@@ -19,9 +19,10 @@ As this research topic remains very broad, a Github repository allows to share a
 This package is intended to provide:
 --------------------------------------------
 
-- Python scripts for interfacing the kit.
-- Acquisitions and reconstructions scripts implementing various compressed imaging methods 
-- Analysis tools to make use of the measured datacubes 
+- Python programs to operate the kit.
+- Several compressed imaging methods implemented
+- Analysis tools to make use of the measured datacubes
+- A range of user interfaces enabling both advanced and non-advanced users to carry out these various actions 
 
 <p align="center">
 <img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/blob/main/imgs/ONEPIX_kit.JPG" width="350" >
