@@ -27,7 +27,3 @@ This package is intended to provide:
 <p align="center">
 <img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/blob/main/imgs/ONEPIX_kit.JPG" width="350" >
 </p>
-
-<p align="center">
-<img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/wiki/img/savethedate.png" width="350" >
-</p>
