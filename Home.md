@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/blob/main/imgs/logos.png" width="500" >
+<img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/wiki/img/logos.png" width="500" >
 </p>
 
 Introduction
@@ -12,7 +12,7 @@ The current implementation has been developed in Python 3 and tested on a Raspbe
 Motivations
 ------------
 As the various spectral imaging technologies are relatively very expensive, we want to popularise the use of these new cutting-edge technologies. Thus, this kit aims to allow anyone to design their own kit or to order one from Photonics Bretagne.
-As this research topic remains very broad, a Github repository allows to share all the contributions made within a community dedicated to single-pixel hyperspectral imaging.
+As this research topic remains very broad, a GitHub repository allows to share all the contributions made within a community dedicated to single-pixel hyperspectral imaging.
 
 
 
@@ -25,5 +25,5 @@ This package is intended to provide:
 - A range of user interfaces enabling both advanced and non-advanced users to carry out these various actions 
 
 <p align="center">
-<img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/blob/main/imgs/ONEPIX_kit.JPG" width="350" >
+<img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/wiki/img/ONEPIX_kit.JPG" width="350" >
 </p>
