@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/wiki/img/logos.png" width="500" >
+<img src="https://github.com/PhotonicsOpenProjects/ONE-PIX/wiki/img/logos.png" width="200" >
 </p>
 
 Introduction
